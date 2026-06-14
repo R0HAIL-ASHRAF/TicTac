@@ -112,7 +112,7 @@ void display(char board[row][col])
 }
 bool validmove(char board[row][col], int x, int y)
 {
-	if (x >= row || y >= col)
+	if (x >= row || y >= col || x < 0 || y < 0) // Fix: this will prevent negative indices and out-of-bounds access
 	{
 		return false;
 	}
